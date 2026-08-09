@@ -1,6 +1,3 @@
-Here’s a well-structured **README** file description for your **Food Ordering App** project on GitHub:
-
----
 
 # **Food Ordering App**
 
